@@ -1,3 +1,4 @@
+#part 1
 with open("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 6: Trash Compactor/data.txt", "r") as file:
     lines = file.read().splitlines()
 
@@ -53,7 +54,7 @@ for left, right in blocks:
 
 print(grand_total)
 
-
+#part 2
 def parse_worksheet(filename):
     with open(filename, "r") as f:
         lines = [line.rstrip("\n") for line in f]
