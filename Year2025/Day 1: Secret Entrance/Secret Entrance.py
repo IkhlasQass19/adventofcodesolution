@@ -1,3 +1,9 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 result = []
 '''def get_password(arr, IntialPos):
     position = IntialPos
@@ -27,7 +33,7 @@ def get_password(arr, IntialPos):
         countZero += count_multiples(start, end)
     return countZero
 
-with open("data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     for line in file:
         line = line.strip()  # remove spaces/newlines
         if line:  # skip empty lines
