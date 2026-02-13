@@ -1,3 +1,9 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 def get_all_invalid_indices1(arr):
     all_invalid_indices= []
     for start, end in arr:
@@ -27,7 +33,7 @@ def get_all_invalid_indices2(arr):
 
 result = []
 
-with open("data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     for line in file:
         line = line.strip()
         if not line:
