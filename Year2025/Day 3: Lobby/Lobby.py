@@ -1,3 +1,9 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 def build_number(arr):
     maxFirstValue = 0
     maxSecondValue = 0
@@ -60,7 +66,7 @@ def get_max_joltage2(array):
 
 result = []
 
-with open("data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     for line in file:
         line = line.strip()
 
