@@ -1,3 +1,9 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 matrix = []
 def get_rolls(matrix):
     NumberOfRolls =0
@@ -41,7 +47,7 @@ def get_rolls2(matrix):
         if(NumberOfRolls==0) :
             break
     return TotalNumberOfRolls
-with open("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 4: Printing Department/data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     for line in file:
         line = line.strip()
         if line:
