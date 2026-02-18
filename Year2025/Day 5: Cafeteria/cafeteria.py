@@ -1,6 +1,12 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 ranges = []
 
-with open("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 5: Cafeteria/data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     content = file.read()
 
 ranges_text, ids_text = content.strip().split("\n\n")
