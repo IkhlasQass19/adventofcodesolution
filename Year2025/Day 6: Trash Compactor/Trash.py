@@ -1,5 +1,11 @@
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
 #part 1
-with open("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 6: Trash Compactor/data.txt", "r") as file:
+with input_path.open(encoding="utf-8") as file:
     lines = file.read().splitlines()
 
 width = max(len(line) for line in lines)
@@ -56,7 +62,7 @@ print(grand_total)
 
 #part 2
 def parse_worksheet(filename):
-    with open(filename, "r") as f:
+    with open(filename, encoding="utf-8") as f:
         lines = [line.rstrip("\n") for line in f]
 
     width = max(len(line) for line in lines)
@@ -117,6 +123,6 @@ def solve_part_two(lines):
 
 
 if __name__ == "__main__":
-    lines = parse_worksheet("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 6: Trash Compactor/data.txt")
+    lines = parse_worksheet(input_path)
     answer = solve_part_two(lines)
     print(answer)
