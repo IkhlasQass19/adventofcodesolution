@@ -1,4 +1,10 @@
-with open("/Users/qassimiikhlas/Documents/GitHub/adventofcodesolution/Year2025/Day 7: Laboratories/data.txt", "r") as file:
+from pathlib import Path
+import sys
+
+
+input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+
+with input_path.open(encoding="utf-8") as file:
     lines = file.read().splitlines()
     matrix = [line.split() for line in lines]
     for i, row in enumerate(matrix):
