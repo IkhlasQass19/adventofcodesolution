@@ -18,16 +18,16 @@ The Day 3 solver selects twelve digits from each of the 200 input rows and print
 | [4 · Printing Department](Year2025/Day%204%3A%20Printing%20Department/Printing_Department.py) | Count eight neighboring cells and remove accessible rolls in rounds. |
 | [5 · Cafeteria](Year2025/Day%205%3A%20Cafeteria/cafeteria.py) | Test IDs against ranges, then merge sorted intervals to count all covered IDs. |
 | [6 · Trash Compactor](Year2025/Day%206%3A%20Trash%20Compactor/Trash.py) | Split a fixed-width worksheet at blank columns and evaluate the arithmetic in each block. |
+| [7 · Laboratories](Year2025/Day%207%3A%20Laboratories/Laboratories.py) | Trace a beam through a grid of splitters. |
 
-## Run Day 3
+## Run a solution
 
-From the repository root, change into the puzzle directory so the script can find its `data.txt` file. Python 3 is the only requirement for this example.
+All seven solvers run with Python 3 and accept a local input file as their first argument. From the repository root, for example:
 
 ```sh
-cd "Year2025/Day 3: Lobby"
-python3 Lobby.py
+python3 "Year2025/Day 3: Lobby/Lobby.py" /path/to/puzzle-input.txt
 ```
 
-The script prints the sum of the maximum twelve-digit values across all rows. Days 1 and 2 also read input from the current directory. The scripts for Days 4–6 use absolute input paths that need to point to the corresponding local `data.txt`.
+Day 3 prints the sum of the maximum twelve-digit values across the input rows. If you omit the input argument, the solver reads `data.txt` next to its script.
 
-Advent of Code puzzles and inputs belong to their respective creator.
+Find your own puzzle input on the corresponding [Advent of Code 2025 puzzle page](https://adventofcode.com/2025).
