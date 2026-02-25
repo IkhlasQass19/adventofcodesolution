@@ -1,5 +1,7 @@
 # Advent of Code solutions
 
+[2027 roadmap](ROADMAP.md)
+
 My Python solutions to [Advent of Code 2025](https://adventofcode.com/2025). Day 3 is a good place to start. Its solver uses a stack to select twelve digits from each row, keeping their original order while maximizing the resulting number.
 
 ## Demo output
