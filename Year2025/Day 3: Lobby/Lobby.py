@@ -2,8 +2,6 @@ from pathlib import Path
 import sys
 
 
-input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
-
 def build_number(arr):
     maxFirstValue = 0
     maxSecondValue = 0
@@ -63,17 +61,16 @@ def get_max_joltage2(array):
     return result
 
 
+def solve(lines):
+    total = 0
+    for line in lines:
+        row = line.strip()
+        if row:
+            total += build_number2([int(digit) for digit in row])
+    return total
 
-result = []
 
-with input_path.open(encoding="utf-8") as file:
-    for line in file:
-        line = line.strip()
-
-        if line:
-            digits = [int(ch) for ch in line]
-            result.append(digits)
-
-total = get_max_joltage2(result)
-
-print(total)
+if __name__ == "__main__":
+    input_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).with_name("data.txt")
+    with input_path.open(encoding="utf-8") as file:
+        print(solve(file))
