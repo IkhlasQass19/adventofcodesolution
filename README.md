@@ -2,6 +2,12 @@
 
 My Python solutions to [Advent of Code 2025](https://adventofcode.com/2025). Day 3 is a good place to start. Its solver uses a stack to select twelve digits from each row, keeping their original order while maximizing the resulting number.
 
+## Demo output
+
+![Day 3 Lobby terminal demo showing the actual output 172740584266849](docs/day3-demo.svg)
+
+The Day 3 solver selects twelve digits from each of the 200 input rows and prints their total. [Day 3 and Day 6 output gallery](docs/screenshots.md).
+
 ## 2025 solutions
 
 | Day | Approach in the code |
